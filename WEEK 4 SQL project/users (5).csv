@@ -1,0 +1,41 @@
+user_id,gender,age,region,join_date
+1,Male,41,North,2025-08-05
+2,Female,39,Central,2025-07-20
+3,Male,18,North,2025-07-19
+4,Prefer not to say,20,South,2025-08-12
+5,Prefer not to say,19,Central,2025-07-21
+6,Male,56,Central,2025-07-23
+7,Female,52,Central,2025-09-14
+8,Female,30,North,2025-08-10
+9,Male,34,West,2025-08-20
+10,Female,52,East,2025-07-25
+11,Male,22,Central,2025-08-20
+12,Male,39,North,2025-08-21
+13,Female,52,North,2025-08-20
+14,Male,47,Central,2025-08-24
+15,Non-binary,45,Central,2025-08-12
+16,Prefer not to say,39,East,2025-09-13
+17,Male,60,South,2025-07-31
+18,Non-binary,49,West,2025-07-21
+19,Non-binary,44,East,2025-09-10
+20,Female,23,Central,2025-08-23
+21,Male,37,South,2025-08-11
+22,Prefer not to say,42,North,2025-09-13
+23,Female,51,Central,2025-08-27
+24,Non-binary,37,East,2025-09-04
+25,Prefer not to say,53,West,2025-08-23
+26,Female,33,West,2025-07-20
+27,Female,19,East,2025-08-29
+28,Prefer not to say,34,West,2025-08-26
+29,Non-binary,17,West,2025-09-10
+30,Male,55,North,2025-08-07
+31,Female,29,East,2025-08-16
+32,Male,41,West,2025-07-24
+33,Prefer not to say,21,South,2025-09-12
+34,Prefer not to say,51,East,2025-08-13
+35,Male,43,Central,2025-09-10
+36,Prefer not to say,38,West,2025-08-02
+37,Male,21,South,2025-07-30
+38,Male,58,South,2025-07-25
+39,Prefer not to say,53,South,2025-07-16
+40,Non-binary,16,South,2025-08-01
